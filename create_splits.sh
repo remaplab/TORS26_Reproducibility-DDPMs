@@ -1,0 +1,12 @@
+#!/bin/bash
+python3 run_SIGIR24_GiffCF_experiment.py 
+python3 run_SIGIR24_CF_Diff_experiment.py
+python3 run_SIGIR24_DDRM_experiment.py
+python3 run_SIGIR23_DiffRec_experiment.py
+python3 run_SIGIR23_LDiffRec_experiment.py
+python3 run_SIGIR23_LTDiffRec_experiment.py
+python3 run_SIGIR23_TDiffRec_experiment.py
+python3 run_SIGIR24_DDRM_experiment_FINAL_HPARAMS.py
+python3 run_SIGIR23_DiffRec_experiment_FINAL_HPARAMS.py
+python3 run_SIGIR23_LDiffRec_experiment_FINAL_HPARAMS.py
+python3 run_SIGIR23_LTDiffRec_experiment_FINAL_HPARAMS.py
